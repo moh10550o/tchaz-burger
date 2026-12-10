@@ -168,18 +168,17 @@ html[lang=ar] :is(.hero p,.about p,.cb p){font-family:"Noto Kufi Arabic",Tahoma,
 </section>
 
 <style>
-.vision{background:var(--rd);color:#F3F1EB;position:relative;overflow:hidden}
-.vision::after{content:"";position:absolute;inset-block-start:-120px;inset-inline-end:-120px;width:360px;aspect-ratio:1;border-radius:50%;background:#B8413F;opacity:.35}
-.vision .wrap{position:relative;z-index:1}
-.vision .sec-h{color:#F3F1EB}.vision .sec-h span{color:#D1CCBD}
-.vlead{font-size:clamp(18px,2vw,23px);font-weight:600;line-height:1.75;max-width:46ch;margin:14px 0 0;color:#F3F1EB;text-wrap:balance}
+.vision{--vb:light-dark(#D1CCBD,#2B251F);--vc:light-dark(#F3F1EB,#211C18);background:var(--vb);color:var(--ink);text-align:center;position:relative;overflow:hidden}
+.vision .wrap{position:relative;z-index:1;padding-inline:max(16px,min(5vw,40px))}
+.vision .sec-h{text-align:center}
+.vlead{font-size:clamp(16px,1.4vw,19px);font-weight:600;line-height:1.8;margin:14px auto 0;color:light-dark(#3B342C,#EEEAE1);text-wrap:balance}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:32px}
-.vc{background:rgba(243,241,235,.08);border:1px solid rgba(243,241,235,.18);border-radius:20px;padding:22px 20px}
-.vc i{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:#D1CCBD;font-style:normal}
-.vc i svg{width:28px;height:28px;fill:#9E2A2B}
-.vc h3{font-size:19px;margin:16px 0 8px;color:#F3F1EB}
+.vc{background:var(--vc);border:1px solid var(--ln);border-radius:20px;padding:24px 20px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.vc i{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:var(--rd);font-style:normal}
+.vc i svg{width:28px;height:28px;fill:#F3F1EB}
+.vc h3{font-size:19px;margin:16px 0 8px;color:var(--ink)}
 html[lang=en] .vc h3{font-size:16px}
-.vc p{margin:0;font-size:15px;line-height:1.8;color:#E4DDD3}
+.vc p{margin:0;font-size:15px;line-height:1.8;color:var(--mu);text-wrap:balance}
 html[lang=en] .vc p{font-size:14px;line-height:1.7}
 </style>
 <section class="band vision" id="vision">
