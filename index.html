@@ -14,13 +14,13 @@
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@700;800&family=Readex+Pro:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"TCHAZ Burger | تشاز برجر","servesCuisine":["Burgers","Fast food"],"telephone":"+966562355942","priceRange":"SAR 1–24","hasMap":"https://maps.app.goo.gl/2XGDFuh4JTcNntyU6","image":"img/icon.png"}</script>
 <style>
 /* VOICE: loud, confident street-burger joint — short lines, big prices.
    IDEA: the restaurant's own printed menu board and burger box.
    PICTURE: the Hero Tchaz beef burger photo in a tilted frame on a beige field, logo embossed tone-on-tone.
-   COLOUR and TYPE: brand beige #D1CCBD dominant, beige tints for surfaces, deep red #9E2A2B for buttons and accents; Readex Pro.
+   COLOUR and TYPE: brand beige #D1CCBD dominant, beige tints for surfaces, deep red #9E2A2B for buttons and accents; Noto Kufi Arabic + Unbounded everywhere, echoing the logo lettering.
    LAYOUT: beige hero → about → sticky category bar + menu grid → location & contact → red footer. */
 :root{color-scheme:light dark;--be:#D1CCBD;--be2:#DDD9CC;--be3:#BAB3A0;--brn:#3B342C;--rd:#9E2A2B;--rd2:#7E1F20;--or:light-dark(#9E2A2B,#C4473F);
 --bg:light-dark(#F3F1EB,#1B1814);--sf:light-dark(#FCFBF8,#26221C);--sf2:light-dark(#E7E3D9,#2F2A23);--ink:light-dark(#2E2822,#EEEAE1);--mu:light-dark(#6F675B,#B3AB9C);--ln:light-dark(#DBD6C9,#3D372E);--pr:light-dark(#9E2A2B,#E07A6E)}
@@ -28,17 +28,17 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:150px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Readex Pro",Tahoma,system-ui,sans-serif;overflow-x:clip}
-html[lang=en] body{line-height:1.6}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 Unbounded,"Noto Kufi Arabic",Tahoma,system-ui,sans-serif;overflow-x:clip}
+html[lang=en] body{line-height:1.65;font-size:15px}
 a{color:inherit}img{max-width:100%;display:block}
-h1,h2,h3{line-height:1.35;margin:0;text-wrap:balance;font-family:"Noto Kufi Arabic","Readex Pro",Tahoma,sans-serif;font-weight:800}
-html[lang=en] :is(h1,h2,h3){font-family:Unbounded,"Readex Pro",system-ui,sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+h1,h2,h3{line-height:1.4;margin:0;text-wrap:balance;font-weight:800}
+html[lang=en] :is(h1,h2,h3){font-weight:600;line-height:1.15;letter-spacing:-.01em}
 html[lang=en] .hero h1{font-size:clamp(24px,3.3vw,42px)}
 html[lang=en] :is(.sec-h,.about h2){font-size:clamp(24px,3vw,38px)}
 html[lang=en] .cat h3{font-size:clamp(19px,2vw,24px)}
 .wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px)}
 .band{padding-block:clamp(40px,6vw,88px)}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 22px;border-radius:14px;font:600 16px/1.2 inherit;font-family:inherit;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 22px;border-radius:14px;font-family:inherit;font-weight:600;font-size:16px;line-height:1.2;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
 .btn svg{width:20px;height:20px;flex:none}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
 :focus-visible{outline:3px solid var(--or);outline-offset:3px}
