@@ -6,7 +6,7 @@
 <title>تشاز برجر | TCHAZ Burger</title>
 <meta name="claude:search" content="The official bilingual website of TCHAZ Burger (تشاز برجر), a burger restaurant. Visitors browse the full menu with prices, calories and product photos by category, read about the restaurant, open its location on Google Maps and order by phone or WhatsApp. Bold orange, beige and deep red brand colors with an Arabic and English toggle.">
 <meta name="description" content="مطعم تشاز برجر: برجر الدجاج المقرمش وبرجر اللحم، ساندوتشات الراب، وجبات الأطفال والصوصات الخاصة. تصفح المنيو والأسعار واطلب عبر واتساب 0562355942.">
-<meta name="theme-color" content="#FE5000">
+<meta name="theme-color" content="#D1CCBD">
 <meta property="og:title" content="تشاز برجر | TCHAZ Burger">
 <meta property="og:description" content="برجر بطابع خاص — تصفح المنيو والأسعار واطلب عبر واتساب.">
 <meta property="og:image" content="img/icon.png">
@@ -19,11 +19,12 @@
 <style>
 /* VOICE: loud, confident street-burger joint — short lines, big prices.
    IDEA: the restaurant's own printed menu board and burger box.
-   PICTURE: a drawn burger stack on a full orange field, cut with the logo's angled strokes.
-   COLOUR and TYPE: orange #FE5000 dominant, beige #D1CCBD support, deep red #9E2A2B accent; Readex Pro (wide, geometric like the logo).
-   LAYOUT: orange hero → about → sticky category bar + menu grid → location & contact → red footer. */
-:root{color-scheme:light dark;--or:#FE5000;--or2:#FF6C2F;--be:#D1CCBD;--rd:#9E2A2B;--rd2:#7E1F20;
---bg:light-dark(#F5F2EB,#150F0D);--sf:light-dark(#FFFFFF,#221816);--sf2:light-dark(#ECE7DC,#2C201D);--ink:light-dark(#24140F,#F4EEE6);--mu:light-dark(#6E5E57,#B9ABA2);--ln:light-dark(#E2DCCF,#3A2C28);--pr:light-dark(#9E2A2B,#FF8A5C)}
+   PICTURE: the Hero Tchaz beef burger photo in a tilted frame on a beige field, logo embossed tone-on-tone.
+   COLOUR and TYPE: brand beige #D1CCBD dominant, beige tints for surfaces, deep red #9E2A2B for buttons and accents; Readex Pro.
+   LAYOUT: beige hero → about → sticky category bar + menu grid → location & contact → red footer. */
+:root{color-scheme:light dark;--be:#D1CCBD;--be2:#DDD9CC;--be3:#BAB3A0;--brn:#3B342C;--rd:#9E2A2B;--rd2:#7E1F20;--or:light-dark(#9E2A2B,#C4473F);
+--bg:light-dark(#F3F1EB,#1B1814);--sf:light-dark(#FCFBF8,#26221C);--sf2:light-dark(#E7E3D9,#2F2A23);--ink:light-dark(#2E2822,#EEEAE1);--mu:light-dark(#6F675B,#B3AB9C);--ln:light-dark(#DBD6C9,#3D372E);--pr:light-dark(#9E2A2B,#E07A6E)}
+.emb{filter:drop-shadow(0 1px 0 rgba(255,255,255,.55)) drop-shadow(1px 3px 3px rgba(60,48,32,.35))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:150px}
@@ -45,7 +46,7 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
 <style>
 .hd{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
 .hd .wrap{display:flex;align-items:center;gap:20px;height:68px}
-.hd .lg img{height:34px;width:auto}
+.hd .lg img{height:34px;width:auto;filter:drop-shadow(0 1px 0 rgba(255,255,255,.5)) drop-shadow(0 1px 1.5px rgba(60,48,32,.55))}
 .nav{display:flex;gap:4px;margin-inline-start:auto}
 .nav a{text-decoration:none;font-weight:500;padding:8px 12px;border-radius:10px}
 .nav a:hover{background:var(--sf2)}
@@ -57,7 +58,7 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
 </style>
 <header class="hd">
   <div class="wrap">
-    <a class="lg" href="#top" aria-label="تشاز برجر"><img src="img/logo-orange.png" alt="TCHAZ تشاز" width="640" height="314"></a>
+    <a class="lg" href="#top" aria-label="تشاز برجر"><img class="emb" src="img/logo-beige.png" alt="TCHAZ تشاز" width="640" height="314"></a>
     <nav class="nav" aria-label="الأقسام">
       <a href="#about" data-en="About">عن تشاز</a>
       <a href="#menu" data-en="Menu">المنيو</a>
@@ -70,18 +71,18 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
 </header>
 
 <style>
-.hero{background:var(--or);color:#fff;position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,0 calc(100% - clamp(24px,4vw,56px)))}
-.hero::before{content:"";position:absolute;inset:auto -10% -30% auto;width:60%;aspect-ratio:1;background:var(--or2);border-radius:50%;opacity:.55}
+.hero{background:var(--be);color:var(--brn);position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,0 calc(100% - clamp(24px,4vw,56px)))}
+.hero::before{content:"";position:absolute;inset:auto -10% -30% auto;width:60%;aspect-ratio:1;background:var(--be2);border-radius:50%;opacity:.8}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:32px;padding-block:clamp(36px,6vw,80px) clamp(60px,8vw,110px)}
 .hero .name{width:min(440px,90%);height:auto}
 .hero h1{font-size:clamp(28px,4.2vw,50px);font-weight:700;margin-top:28px}
-.hero p{font-size:clamp(16px,1.6vw,19px);max-width:34em;margin:14px 0 26px;opacity:.95}
+.hero p{font-size:clamp(16px,1.6vw,19px);max-width:34em;margin:14px 0 26px;color:#5A5145}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.cta .w{background:#fff;color:var(--rd)}
+.cta .w{background:transparent;color:var(--rd);box-shadow:inset 0 0 0 2px var(--rd)}
 .cta .wa{background:var(--rd)}
 .shot{position:relative;justify-self:center;width:min(100%,480px);margin:0}
 .shot::before{content:"";position:absolute;inset:7% -5% -5% 7%;background:var(--rd);border-radius:34px;transform:rotate(5deg)}
-.frame{position:relative;aspect-ratio:1;border-radius:34px;overflow:hidden;background:var(--or2);border:6px solid #fff;transform:rotate(-3deg);box-shadow:0 34px 60px -24px rgba(60,10,0,.55)}
+.frame{position:relative;aspect-ratio:1;border-radius:34px;overflow:hidden;background:var(--be3);border:6px solid #fff;transform:rotate(-3deg);box-shadow:0 34px 60px -24px rgba(60,10,0,.55)}
 .frame img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .shot:hover .frame img{transform:scale(1.05)}
 .frame svg{display:none;width:100%;height:100%;padding:6%}
@@ -93,7 +94,7 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <img class="name" src="img/logo-white.png" alt="TCHAZ تشاز" width="640" height="314">
+      <img class="name emb" src="img/logo-beige.png" alt="TCHAZ تشاز" width="640" height="314">
       <h1 data-en="Burgers with a signature twist">وجبات البرجر بطابع خاص</h1>
       <p data-en="Crispy chicken, juicy beef, rich wraps and our own sauces — fresh ingredients and bold flavour in every bite.">دجاج مقرمش، لحم شهي، راب غني، وصوصات تشاز الخاصة — مكونات طازجة ونكهة جريئة في كل لقمة.</p>
       <div class="cta">
@@ -219,8 +220,8 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
         <rect width="600" height="400" fill="#9E2A2B"/>
         <g stroke="#B8413F" stroke-width="18" fill="none"><path d="M-20 90h640M-20 250h640M120-20v440M330-20v440M500-20v440"/></g>
         <g stroke="#8A2324" stroke-width="7" fill="none"><path d="M-20 170h640M-20 330h640M40-20v440M230-20v440M420-20v440"/></g>
-        <circle cx="330" cy="110" r="70" fill="#FE5000" opacity=".25"/>
-        <path transform="translate(0 -60)" d="M330 92c-30 0-54 23-54 52 0 40 54 92 54 92s54-52 54-92c0-29-24-52-54-52zm0 74a22 22 0 1 1 0-44 22 22 0 0 1 0 44z" fill="#FE5000"/>
+        <circle cx="330" cy="110" r="70" fill="#D1CCBD" opacity=".18"/>
+        <path transform="translate(0 -60)" d="M330 92c-30 0-54 23-54 52 0 40 54 92 54 92s54-52 54-92c0-29-24-52-54-52zm0 74a22 22 0 1 1 0-44 22 22 0 0 1 0 44z" fill="#D1CCBD"/>
         <rect y="200" width="600" height="200" fill="url(#fade)"/>
         <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9E2A2B" stop-opacity="0"/><stop offset="1" stop-color="#7E1F20"/></linearGradient></defs>
       </svg>
@@ -230,7 +231,7 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
     </a>
     <div class="contact" id="contact">
       <h2 class="sec-h" data-en="Get in &lt;span&gt;touch&lt;/span&gt;" data-html><span>تواصل</span> معنا</h2>
-      <a class="ci" href="tel:+966562355942"><i style="background:var(--or)"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1z"/></svg></i><span><small data-en="Call us">اتصل بنا</small><b class="ltr">056 235 5942</b></span></a>
+      <a class="ci" href="tel:+966562355942"><i style="background:var(--rd)"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1z"/></svg></i><span><small data-en="Call us">اتصل بنا</small><b class="ltr">056 235 5942</b></span></a>
       <a class="ci" href="https://wa.me/966562355942" target="_blank" rel="noopener"><i style="background:#25D366"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></svg></i><span><small data-en="Order on WhatsApp">اطلب عبر واتساب</small><b class="ltr">+966 56 235 5942</b></span></a>
     </div>
   </div>
@@ -246,7 +247,7 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
 </style>
 <footer class="foot">
   <div class="wrap">
-    <img src="img/logo-white.png" alt="TCHAZ تشاز" width="640" height="314">
+    <img src="img/logo-beige.png" alt="TCHAZ تشاز" width="640" height="314">
     <p><span data-en="© TCHAZ Burger. All rights reserved.">© تشاز برجر. جميع الحقوق محفوظة.</span> · <a href="tel:+966562355942" class="ltr">0562355942</a></p>
   </div>
 </footer>
