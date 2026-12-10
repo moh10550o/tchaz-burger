@@ -195,39 +195,47 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
 </section>
 
 <style>
-.visit .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}
+.visit .sec-h{margin-bottom:20px}
 .mapcard{position:relative;border-radius:24px;overflow:hidden;min-height:320px;background:var(--rd);color:#fff;display:flex;flex-direction:column;justify-content:end;padding:clamp(22px,3vw,36px);text-decoration:none}
 .mapcard svg.bg{position:absolute;inset:0;width:100%;height:100%}
 .mapcard>*{position:relative}
+.mapcard .pin{position:absolute;inset-inline-end:9%;top:50%;transform:translateY(-50%);width:clamp(110px,13vw,160px);height:auto}
+@media(max-width:760px){.mapcard .pin{top:28px;transform:none;inset-inline-end:50%;margin-inline-end:-55px;width:110px}}
 .mapcard h3{font-size:clamp(24px,2.8vw,34px)}
 .mapcard p{margin:8px 0 18px;opacity:.9}
 .mapcard .btn{background:#fff;color:var(--rd);align-self:start}
-.contact{display:grid;gap:14px;align-content:start}
+.contact{background:var(--sf2)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:20px}
 .ci{display:flex;align-items:center;gap:16px;background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:18px 20px;text-decoration:none}
 .ci i{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center}
 .ci i svg{width:28px;height:28px;fill:#fff}
 .ci small{display:block;color:var(--mu);font-size:14px}
 .ci b{font-size:21px;font-weight:700}
-@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}.mapcard{min-height:380px}}
+@media(max-width:760px){.mapcard{min-height:380px}}
 </style>
 <section class="band visit" id="visit">
   <div class="wrap">
+    <h2 class="sec-h" data-en="Our &lt;span&gt;location&lt;/span&gt;" data-html><span>موقعنا</span></h2>
     <a class="mapcard" href="https://maps.app.goo.gl/2XGDFuh4JTcNntyU6" target="_blank" rel="noopener">
       <svg class="bg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
         <rect width="600" height="400" fill="#9E2A2B"/>
         <g stroke="#B8413F" stroke-width="18" fill="none"><path d="M-20 90h640M-20 250h640M120-20v440M330-20v440M500-20v440"/></g>
         <g stroke="#8A2324" stroke-width="7" fill="none"><path d="M-20 170h640M-20 330h640M40-20v440M230-20v440M420-20v440"/></g>
-        <circle cx="330" cy="110" r="70" fill="#D1CCBD" opacity=".18"/>
-        <path transform="translate(0 -60)" d="M330 92c-30 0-54 23-54 52 0 40 54 92 54 92s54-52 54-92c0-29-24-52-54-52zm0 74a22 22 0 1 1 0-44 22 22 0 0 1 0 44z" fill="#D1CCBD"/>
         <rect y="200" width="600" height="200" fill="url(#fade)"/>
         <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9E2A2B" stop-opacity="0"/><stop offset="1" stop-color="#7E1F20"/></linearGradient></defs>
       </svg>
+      <svg class="pin" viewBox="0 0 120 150" aria-hidden="true"><circle cx="60" cy="64" r="58" fill="#D1CCBD" opacity=".18"/><path d="M60 8C30 8 6 31 6 60c0 40 54 88 54 88s54-48 54-88C114 31 90 8 60 8zm0 74a22 22 0 1 1 0-44 22 22 0 0 1 0 44z" fill="#D1CCBD"/></svg>
       <h3 data-en="Come visit us">زورونا في تشاز</h3>
       <p data-en="Find the restaurant on Google Maps and get directions.">موقع المطعم على خرائط Google مع الاتجاهات.</p>
       <span class="btn" data-en="Open in Google Maps">افتح في خرائط Google</span>
     </a>
-    <div class="contact" id="contact">
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
       <h2 class="sec-h" data-en="Get in &lt;span&gt;touch&lt;/span&gt;" data-html><span>تواصل</span> معنا</h2>
+      <div class="cgrid">
       <a class="ci" href="tel:+966562355942"><i style="background:var(--rd)"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1z"/></svg></i><span><small data-en="Call us">اتصل بنا</small><b class="ltr">056 235 5942</b></span></a>
       <a class="ci" href="https://wa.me/966562355942" target="_blank" rel="noopener"><i style="background:#25D366"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></svg></i><span><small data-en="Order on WhatsApp">اطلب عبر واتساب</small><b class="ltr">+966 56 235 5942</b></span></a>
     </div>
@@ -335,8 +343,8 @@ function spy(){
   const y=hd.offsetHeight+chipsEl.offsetHeight+24;
   if(Date.now()>lock){let id='';for(const c of document.querySelectorAll('.cat'))if(c.getBoundingClientRect().top<=y)id=c.id;setChip(id||(document.querySelector('.cat')||{}).id)}
   const z=hd.offsetHeight+80;let sec='';
-  for(const id of ['about','menu','visit']){const el=document.getElementById(id);if(el.getBoundingClientRect().top<=z)sec=id}
-  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)sec='visit';
+  for(const id of ['about','menu','visit','contact']){const el=document.getElementById(id);if(el.getBoundingClientRect().top<=z)sec=id}
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)sec='contact';
   navA.forEach(a=>{const h=a.getAttribute('href').slice(1);a.classList.toggle('on',h===sec)});
 }
 let tick=0;
