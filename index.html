@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@700;800&family=Readex+Pro:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"TCHAZ Burger | تشاز برجر","servesCuisine":["Burgers","Fast food"],"telephone":"+966562355942","priceRange":"SAR 1–24","hasMap":"https://maps.app.goo.gl/2XGDFuh4JTcNntyU6","image":"img/icon.png"}</script>
 <style>
 /* VOICE: loud, confident street-burger joint — short lines, big prices.
@@ -31,7 +31,11 @@ html{scroll-padding-top:150px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Readex Pro",Tahoma,system-ui,sans-serif;overflow-x:clip}
 html[lang=en] body{line-height:1.6}
 a{color:inherit}img{max-width:100%;display:block}
-h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
+h1,h2,h3{line-height:1.35;margin:0;text-wrap:balance;font-family:"Noto Kufi Arabic","Readex Pro",Tahoma,sans-serif;font-weight:800}
+html[lang=en] :is(h1,h2,h3){font-family:Unbounded,"Readex Pro",system-ui,sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+html[lang=en] .hero h1{font-size:clamp(24px,3.3vw,42px)}
+html[lang=en] :is(.sec-h,.about h2){font-size:clamp(24px,3vw,38px)}
+html[lang=en] .cat h3{font-size:clamp(19px,2vw,24px)}
 .wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px)}
 .band{padding-block:clamp(40px,6vw,88px)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 22px;border-radius:14px;font:600 16px/1.2 inherit;font-family:inherit;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
