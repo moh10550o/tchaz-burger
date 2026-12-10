@@ -169,7 +169,8 @@ html[lang=ar] :is(.hero p,.about p,.cb p){font-family:"Noto Kufi Arabic",Tahoma,
 <style>
 .menu{background:var(--sf2)}
 .mh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px}
-.mh p{margin:0;color:var(--mu)}
+.mh p{margin:0;color:var(--mu);line-height:1.9}
+@media(max-width:600px){.mh p{font-size:clamp(11.5px,3.3vw,14px)}}
 .chips{position:sticky;top:68px;z-index:10;background:var(--sf2);display:flex;gap:8px;overflow-x:auto;padding:14px 0;margin-top:18px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chips a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 18px;border-radius:999px;background:var(--sf);border:1px solid var(--ln);white-space:nowrap}
@@ -214,7 +215,7 @@ html[lang=ar] :is(.hero p,.about p,.cb p){font-family:"Noto Kufi Arabic",Tahoma,
   <div class="wrap">
     <div class="mh">
       <h2 class="sec-h" data-en="The &lt;span&gt;menu&lt;/span&gt;" data-html><span>المنيو</span> والأسعار</h2>
-      <p data-en="Prices in Saudi riyals, VAT included · Calories shown for each meal">الأسعار المعتمدة بالريال السعودي شامل لضريبة القيمة المضافة · مضاف السعرات لكل وجبة</p>
+      <p data-en="Prices in Saudi riyals, VAT included&lt;br&gt;Calories shown for each meal" data-html>الأسعار المعتمدة بالريال السعودي شامل لضريبة القيمة المضافة<br>مضاف السعرات لكل وجبة</p>
     </div>
     <nav class="chips" id="chips" aria-label="أقسام المنيو"></nav>
     <div id="cats"></div>
