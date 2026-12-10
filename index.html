@@ -84,14 +84,17 @@ html[lang=en] .cat h3{font-size:clamp(19px,2vw,24px)}
 </header>
 
 <style>
-.hero{background:var(--be);color:var(--brn);position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,0 calc(100% - clamp(24px,4vw,56px)))}
-.hero::before{content:"";position:absolute;inset:auto -10% -30% auto;width:60%;aspect-ratio:1;background:var(--be2);border-radius:50%;opacity:.8}
+.hero{--hb:light-dark(#D1CCBD,#2B251F);--hb2:light-dark(#DDD9CC,#362F28);--ht:light-dark(#3B342C,#EEEAE1);--hp:light-dark(#5A5145,#C9C1B2);--hl:light-dark(#9E2A2B,#D1CCBD);background:var(--hb);color:var(--ht);position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,0 calc(100% - clamp(24px,4vw,56px)))}
+.hero::before{content:"";position:absolute;inset:auto -10% -30% auto;width:60%;aspect-ratio:1;background:var(--hb2);border-radius:50%;opacity:.8}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:32px;padding-block:clamp(36px,6vw,80px) clamp(60px,8vw,110px)}
 .hero .name{width:min(440px,90%);height:auto}
+.hero .name-d{display:none}
+:root[data-theme=dark] .hero .name-l{display:none}:root[data-theme=dark] .hero .name-d{display:block}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hero .name-l{display:none}:root:not([data-theme=light]) .hero .name-d{display:block}}
 .hero h1{font-size:clamp(28px,4.2vw,50px);font-weight:700;margin-top:28px}
-.hero p{font-size:clamp(16px,1.6vw,19px);max-width:34em;margin:14px 0 26px;color:#5A5145}
+.hero p{font-size:clamp(16px,1.6vw,19px);max-width:34em;margin:14px 0 26px;color:var(--hp)}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.cta .w{background:transparent;color:var(--rd);box-shadow:inset 0 0 0 2px var(--rd)}
+.cta .w{background:transparent;color:var(--hl);box-shadow:inset 0 0 0 2px var(--hl)}
 .cta .wa{background:var(--rd)}
 .shot{position:relative;justify-self:center;width:min(100%,480px);margin:0}
 .shot::before{content:"";position:absolute;inset:7% -5% -5% 7%;background:var(--rd);border-radius:34px;transform:rotate(5deg)}
@@ -105,7 +108,7 @@ html[lang=en] .cat h3{font-size:clamp(19px,2vw,24px)}
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <img class="name" src="img/logo-red.png" alt="TCHAZ تشاز" width="640" height="314">
+      <img class="name name-l" src="img/logo-red.png" alt="TCHAZ تشاز" width="640" height="314"><img class="name name-d" src="img/logo-beige.png" alt="" width="640" height="314">
       <h1 data-en="Burgers with a signature twist">وجبات البرجر بطابع خاص</h1>
       <p data-en="Crispy chicken, juicy beef, rich wraps and our own sauces — fresh ingredients and bold flavour in every bite.">دجاج مقرمش، لحم شهي، راب غني، وصوصات تشاز الخاصة — مكونات طازجة ونكهة جريئة في كل لقمة.</p>
       <div class="cta">
