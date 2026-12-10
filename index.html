@@ -51,7 +51,10 @@ html[lang=en] .cat h3{font-size:clamp(19px,2vw,24px)}
 <style>
 .hd{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
 .hd .wrap{display:flex;align-items:center;gap:20px;height:68px}
-.hd .lg img{height:34px;width:auto;filter:drop-shadow(0 1px 0 rgba(255,255,255,.5)) drop-shadow(0 1px 1.5px rgba(60,48,32,.55))}
+.hd .lg img{height:34px;width:auto}
+.hd .lg .lg-d{display:none}
+:root[data-theme=dark] .hd .lg .lg-l{display:none}:root[data-theme=dark] .hd .lg .lg-d{display:block}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hd .lg .lg-l{display:none}:root:not([data-theme=light]) .hd .lg .lg-d{display:block}}
 .nav{display:flex;gap:4px;margin-inline-start:auto}
 .nav a{text-decoration:none;font-weight:500;padding:8px 12px;border-radius:10px}
 .nav a:hover{background:var(--sf2)}
@@ -67,7 +70,7 @@ html[lang=en] .cat h3{font-size:clamp(19px,2vw,24px)}
 </style>
 <header class="hd">
   <div class="wrap">
-    <a class="lg" href="#top" aria-label="تشاز برجر"><img class="emb" src="img/logo-beige.png" alt="TCHAZ تشاز" width="640" height="314"></a>
+    <a class="lg" href="#top" aria-label="تشاز برجر"><img class="lg-l" src="img/logo-red.png" alt="TCHAZ تشاز" width="640" height="314"><img class="lg-d" src="img/logo-beige.png" alt="TCHAZ تشاز" width="640" height="314"></a>
     <nav class="nav" aria-label="الأقسام">
       <a href="#about" data-en="About">عن تشاز</a>
       <a href="#menu" data-en="Menu">المنيو</a>
