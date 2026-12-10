@@ -259,23 +259,23 @@ html[lang=en] .vc p{font-size:14px;line-height:1.7}
 </section>
 
 <style>
-.visit .sec-h{margin-bottom:20px}
-.mapcard{position:relative;border-radius:24px;overflow:hidden;min-height:320px;background:var(--rd);color:#fff;display:flex;flex-direction:column;justify-content:end;padding:clamp(22px,3vw,36px);text-decoration:none}
+.visit .sec-h{margin-bottom:20px;text-align:center}
+.contact .sec-h{text-align:center}
+.mapcard{position:relative;border-radius:24px;overflow:hidden;min-height:320px;background:var(--rd);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(26px,3.4vw,44px);text-decoration:none}
 .mapcard svg.bg{position:absolute;inset:0;width:100%;height:100%}
 .mapcard>*{position:relative}
-.mapcard .pin{position:absolute;inset-inline-end:9%;top:50%;transform:translateY(-50%);width:clamp(110px,13vw,160px);height:auto}
-@media(max-width:760px){.mapcard .pin{top:28px;transform:none;inset-inline-end:50%;margin-inline-end:-55px;width:110px}}
+.mapcard .pin{width:clamp(76px,7vw,96px);height:auto;margin-bottom:10px}
 .mapcard h3{font-size:clamp(24px,2.8vw,34px)}
-.mapcard p{margin:8px 0 18px;opacity:.9}
-.mapcard .btn{background:#fff;color:var(--rd);align-self:start}
+.mapcard p{margin:8px 0 18px;opacity:.9;text-wrap:balance}
+.mapcard .btn{background:#fff;color:var(--rd);align-self:center}
 .contact{background:var(--sf2)}
 .cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:20px}
-.ci{display:flex;align-items:center;gap:16px;background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:18px 20px;text-decoration:none}
+.ci{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:18px 20px;text-decoration:none}
 .ci i{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center}
 .ci i svg{width:28px;height:28px;fill:#fff}
 .ci small{display:block;color:var(--mu);font-size:14px}
 .ci b{font-size:21px;font-weight:700}
-@media(max-width:760px){.mapcard{min-height:380px}}
+@media(max-width:760px){.mapcard{min-height:340px}}
 </style>
 <section class="band visit" id="visit">
   <div class="wrap">
