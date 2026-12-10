@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تشاز برجر | TCHAZ Burger</title>
+<meta name="claude:search" content="The official bilingual website of TCHAZ Burger (تشاز برجر), a burger restaurant. Visitors browse the full menu with prices, calories and product photos by category, read about the restaurant, open its location on Google Maps and order by phone or WhatsApp. Bold orange, beige and deep red brand colors with an Arabic and English toggle.">
+<meta name="description" content="مطعم تشاز برجر: برجر الدجاج المقرمش وبرجر اللحم، ساندوتشات الراب، وجبات الأطفال والصوصات الخاصة. تصفح المنيو والأسعار واطلب عبر واتساب 0565584874.">
+<meta name="theme-color" content="#FE5000">
+<meta property="og:title" content="تشاز برجر | TCHAZ Burger">
+<meta property="og:description" content="برجر بطابع خاص — تصفح المنيو والأسعار واطلب عبر واتساب.">
+<meta property="og:image" content="img/icon.png">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"TCHAZ Burger | تشاز برجر","servesCuisine":["Burgers","Fast food"],"telephone":"+966565584874","priceRange":"SAR 1–24","hasMap":"https://maps.app.goo.gl/2XGDFuh4JTcNntyU6","image":"img/icon.png"}</script>
+<style>
+/* VOICE: loud, confident street-burger joint — short lines, big prices.
+   IDEA: the restaurant's own printed menu board and burger box.
+   PICTURE: a drawn burger stack on a full orange field, cut with the logo's angled strokes.
+   COLOUR and TYPE: orange #FE5000 dominant, beige #D1CCBD support, deep red #9E2A2B accent; Readex Pro (wide, geometric like the logo).
+   LAYOUT: orange hero → about → sticky category bar + menu grid → location & contact → red footer. */
+:root{color-scheme:light dark;--or:#FE5000;--or2:#FF6C2F;--be:#D1CCBD;--rd:#9E2A2B;--rd2:#7E1F20;
+--bg:light-dark(#F5F2EB,#150F0D);--sf:light-dark(#FFFFFF,#221816);--sf2:light-dark(#ECE7DC,#2C201D);--ink:light-dark(#24140F,#F4EEE6);--mu:light-dark(#6E5E57,#B9ABA2);--ln:light-dark(#E2DCCF,#3A2C28);--pr:light-dark(#9E2A2B,#FF8A5C)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Readex Pro",Tahoma,system-ui,sans-serif;overflow-x:clip}
+html[lang=en] body{line-height:1.6}
+a{color:inherit}img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(40px,6vw,88px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 22px;border-radius:14px;font:600 16px/1.2 inherit;font-family:inherit;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+.hd .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.hd .lg img{height:34px;width:auto}
+.nav{display:flex;gap:4px;margin-inline-start:auto}
+.nav a{text-decoration:none;font-weight:500;padding:8px 12px;border-radius:10px}
+.nav a:hover{background:var(--sf2)}
+.lang{background:var(--sf2);color:var(--ink);min-height:44px;padding:8px 14px;font-size:15px}
+.wa{background:var(--rd);color:#fff}
+.hd .wa{min-height:44px;padding:8px 16px}
+@media(max-width:820px){.nav{display:none}.lang{margin-inline-start:auto}.hd .wa span{display:none}.hd .wa{padding:8px 12px}}
+</style>
+<header class="hd">
+  <div class="wrap">
+    <a class="lg" href="#top" aria-label="تشاز برجر"><img src="img/logo-orange.png" alt="TCHAZ تشاز" width="640" height="314"></a>
+    <nav class="nav" aria-label="الأقسام">
+      <a href="#menu" data-en="Menu">المنيو</a>
+      <a href="#about" data-en="About">عن تشاز</a>
+      <a href="#visit" data-en="Location">الموقع</a>
+      <a href="#contact" data-en="Contact">تواصل</a>
+    </nav>
+    <button class="btn lang" id="lang" type="button" aria-label="Switch language">English</button>
+    <a class="btn wa" href="https://wa.me/966565584874" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></svg><span data-en="Order on WhatsApp">اطلب واتساب</span></a>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--or);color:#fff;position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,0 calc(100% - clamp(24px,4vw,56px)))}
+.hero::before{content:"";position:absolute;inset:auto -10% -30% auto;width:60%;aspect-ratio:1;background:var(--or2);border-radius:50%;opacity:.55}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:32px;padding-block:clamp(36px,6vw,80px) clamp(60px,8vw,110px)}
+.hero .name{width:min(440px,90%);height:auto}
+.hero h1{font-size:clamp(28px,4.2vw,50px);font-weight:700;margin-top:28px}
+.hero p{font-size:clamp(16px,1.6vw,19px);max-width:34em;margin:14px 0 26px;opacity:.95}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .w{background:#fff;color:var(--rd)}
+.cta .wa{background:var(--rd)}
+.burger{width:100%;max-width:520px;justify-self:center;height:auto}
+.burger .fl{animation:bob 4s ease-in-out infinite;transform-origin:center}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;text-align:center}.hero .name{margin-inline:auto}.hero p{margin-inline:auto}.cta{justify-content:center}.burger{max-width:280px;order:2}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <img class="name" src="img/logo-white.png" alt="TCHAZ تشاز" width="640" height="314">
+      <h1 data-en="Burgers with a signature twist">وجبات البرجر بطابع خاص</h1>
+      <p data-en="Crispy chicken, juicy beef, rich wraps and our own sauces — fresh ingredients and bold flavour in every bite.">دجاج مقرمش، لحم شهي، راب غني، وصوصات تشاز الخاصة — مكونات طازجة ونكهة جريئة في كل لقمة.</p>
+      <div class="cta">
+        <a class="btn w" href="#menu" data-en="See the menu">تصفّح المنيو</a>
+        <a class="btn wa" href="https://wa.me/966565584874" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span data-en="Order on WhatsApp">اطلب عبر واتساب</span></a>
+      </div>
+    </div>
+    <svg class="burger" viewBox="0 0 520 440" role="img" aria-label="برجر">
+      <ellipse cx="260" cy="404" rx="200" ry="22" fill="#000" opacity=".16"/>
+      <g class="fl">
+        <path d="M80 318h360a18 18 0 0 1 0 0v14a52 52 0 0 1-52 52H132a52 52 0 0 1-52-52z" fill="#E7B07A"/>
+        <path d="M80 318h360v12H80z" fill="#C98A52"/>
+        <path d="M66 268c40 0 50 26 88 26s48-26 106-26 68 26 106 26 48-26 88-26v22c0 18-14 30-32 30H98c-18 0-32-12-32-30z" fill="#6E1D1E"/>
+        <rect x="70" y="232" width="380" height="50" rx="24" fill="#9E2A2B"/>
+        <rect x="70" y="232" width="380" height="14" rx="7" fill="#B8413F"/>
+        <path d="M58 222h404l-34 44-30-26-34 38-34-36-38 40-36-40-34 38-36-40-30 30-36-26z" fill="#FFB020"/>
+        <path d="M60 206c24-14 44 8 66-4s40-16 62 0 44 6 66-4 42-10 64 2 40 10 62-2 44-6 60 8l-8 22H66z" fill="#6DB33F"/>
+        <path d="M96 204c0-96 74-150 164-150s164 54 164 150c0 8-6 12-14 12H110c-8 0-14-4-14-12z" fill="#E7B07A"/>
+        <path d="M124 150c18-54 72-82 136-82" stroke="#F6D2A6" stroke-width="14" stroke-linecap="round" fill="none"/>
+        <g fill="#FFF6E8"><ellipse cx="200" cy="112" rx="7" ry="4" transform="rotate(-20 200 112)"/><ellipse cx="262" cy="96" rx="7" ry="4"/><ellipse cx="320" cy="116" rx="7" ry="4" transform="rotate(20 320 116)"/><ellipse cx="236" cy="148" rx="7" ry="4" transform="rotate(10 236 148)"/><ellipse cx="292" cy="150" rx="7" ry="4" transform="rotate(-15 292 150)"/><ellipse cx="356" cy="160" rx="7" ry="4" transform="rotate(30 356 160)"/><ellipse cx="166" cy="164" rx="7" ry="4" transform="rotate(-30 166 164)"/></g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about h2,.sec-h{font-size:clamp(28px,3.6vw,44px);font-weight:700}
+.about h2 span,.sec-h span{color:var(--or)}
+.about p{font-size:17px;color:var(--mu);margin:16px 0 0;max-width:62ch}
+.facts{display:grid;gap:14px}
+.fact{display:flex;gap:16px;align-items:center;background:var(--sf);border:1px solid var(--ln);border-radius:18px;padding:16px 18px}
+.fact i{flex:none;width:52px;height:52px;border-radius:14px;background:var(--or);display:grid;place-items:center;font-style:normal}
+.fact i svg{width:28px;height:28px;fill:#fff}
+.fact b{display:block;font-size:17px}.fact small{color:var(--mu);font-size:14px}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <h2 data-en="Welcome to &lt;span&gt;TCHAZ&lt;/span&gt;" data-html>أهلاً بك في <span>تشاز</span></h2>
+      <p data-en="TCHAZ serves burgers with a signature twist: crispy chicken burgers and carefully prepared juicy beef burgers, alongside loaded wraps, fun kids' meals, our own range of sauces and tasty sides. Every meal brings together fresh ingredients, bold flavour and the kind of quality that keeps you coming back.">مطعم تشاز… وجبات البرجر بطابع خاص! نقدم برجر الدجاج المقرمش وبرجر اللحم الشهي المحضّر بعناية، إلى جانب ساندوتشات الراب الغنية، ووجبات الأطفال الممتعة، وتشكيلة من الصوصات المميزة والطلبات الجانبية اللذيذة. في تشاز، كل وجبة تجمع بين المكونات الطازجة، والنكهة الجريئة، والجودة التي تستحق تكرار التجربة.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><i><svg viewBox="0 0 24 24"><path d="M3 11a9 7 0 0 1 18 0zm-1 2h20v2H2zm1 4h18a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z"/></svg></i><div><b data-en="Chicken &amp; beef burgers">برجر دجاج ولحم</b><small data-en="Crispy chicken and pure beef, made to order.">دجاج مقرمش ولحم صافي يُحضّر عند الطلب.</small></div></div>
+      <div class="fact"><i><svg viewBox="0 0 24 24"><path d="M9 2h6v3l2 3v13a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V8l2-3zm0 9v6h6v-6z"/></svg></i><div><b data-en="Our own sauces">صوصات تشاز الخاصة</b><small data-en="Special, spicy, Mac and more — from 2 SAR.">الخاص، الحرّاق، الماك وغيرها — من 2 ر.س.</small></div></div>
+      <div class="fact"><i><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg></i><div><b data-en="Kids' meals with a toy">وجبات أطفال مع لعبة</b><small data-en="A meal, fries, a juice and a surprise.">وجبة وبطاطس وعصير ومفاجأة.</small></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.menu{background:var(--sf2)}
+.mh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px}
+.mh p{margin:0;color:var(--mu)}
+.chips{position:sticky;top:68px;z-index:10;background:var(--sf2);display:flex;gap:8px;overflow-x:auto;padding:14px 0;margin-top:18px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 18px;border-radius:999px;background:var(--sf);border:1px solid var(--ln);white-space:nowrap}
+.chips a.on{background:var(--or);border-color:var(--or);color:#fff}
+.cat{padding-top:34px}
+.cat h3{font-size:clamp(22px,2.4vw,28px);display:flex;align-items:center;gap:12px}
+.cat h3::before{content:"";width:14px;height:28px;background:var(--or);clip-path:polygon(40% 0,100% 0,60% 100%,0 100%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px;margin-top:18px}
+.card{background:var(--sf);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--ln);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.ph{aspect-ratio:4/3;background:var(--be) url(img/logo-white.png) center/46% no-repeat;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.no img{display:none}
+.tag{position:absolute;inset-block-start:12px;inset-inline-start:12px;background:var(--rd);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.cb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h4{margin:0;font-size:18px;line-height:1.35}
+.cb p{margin:0;color:var(--mu);font-size:14.5px;line-height:1.7}
+.ft{margin-top:auto;display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-top:8px}
+.price{font-size:24px;font-weight:700;color:var(--pr);white-space:nowrap}
+.price small{font-size:14px;font-weight:500}
+.kc{font-size:13px;color:var(--mu);white-space:nowrap}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;margin-top:14px}
+.row{display:flex;align-items:center;gap:14px;background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:10px;padding-inline-end:16px}
+.row .ph{width:64px;flex:none;border-radius:12px;overflow:hidden;aspect-ratio:1;background-size:70%}
+.row b{flex:1;font-weight:500;font-size:15.5px;line-height:1.4}
+.row .kc{display:block;font-size:12.5px}
+.row .price{font-size:18px}
+.adds{margin-top:16px;font-size:15px;color:var(--mu);font-weight:600}
+@media(max-width:600px){.grid{gap:12px}.card{flex-direction:row}.card .ph{width:118px;flex:none;aspect-ratio:auto;background-size:70%}.cb{padding:12px 14px}.cb h4{font-size:16px}.cb p{font-size:13.5px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.price{font-size:20px}.tag{font-size:11.5px;padding:3px 8px;inset-block-start:8px;inset-inline-start:8px}}
+</style>
+<section class="band menu" id="menu">
+  <div class="wrap">
+    <div class="mh">
+      <h2 class="sec-h" data-en="The &lt;span&gt;menu&lt;/span&gt;" data-html><span>المنيو</span> والأسعار</h2>
+      <p data-en="Prices in Saudi riyals · calories per serving">الأسعار بالريال السعودي · السعرات لكل وجبة</p>
+    </div>
+    <nav class="chips" id="chips" aria-label="أقسام المنيو"></nav>
+    <div id="cats"></div>
+  </div>
+</section>
+
+<style>
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}
+.mapcard{position:relative;border-radius:24px;overflow:hidden;min-height:320px;background:var(--rd);color:#fff;display:flex;flex-direction:column;justify-content:end;padding:clamp(22px,3vw,36px);text-decoration:none}
+.mapcard svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.mapcard>*{position:relative}
+.mapcard h3{font-size:clamp(24px,2.8vw,34px)}
+.mapcard p{margin:8px 0 18px;opacity:.9}
+.mapcard .btn{background:#fff;color:var(--rd);align-self:start}
+.contact{display:grid;gap:14px;align-content:start}
+.ci{display:flex;align-items:center;gap:16px;background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:18px 20px;text-decoration:none}
+.ci i{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center}
+.ci i svg{width:28px;height:28px;fill:#fff}
+.ci small{display:block;color:var(--mu);font-size:14px}
+.ci b{font-size:21px;font-weight:700}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}.mapcard{min-height:380px}}
+</style>
+<section class="band visit" id="visit">
+  <div class="wrap">
+    <a class="mapcard" href="https://maps.app.goo.gl/2XGDFuh4JTcNntyU6" target="_blank" rel="noopener">
+      <svg class="bg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+        <rect width="600" height="400" fill="#9E2A2B"/>
+        <g stroke="#B8413F" stroke-width="18" fill="none"><path d="M-20 90h640M-20 250h640M120-20v440M330-20v440M500-20v440"/></g>
+        <g stroke="#8A2324" stroke-width="7" fill="none"><path d="M-20 170h640M-20 330h640M40-20v440M230-20v440M420-20v440"/></g>
+        <circle cx="330" cy="110" r="70" fill="#FE5000" opacity=".25"/>
+        <path transform="translate(0 -60)" d="M330 92c-30 0-54 23-54 52 0 40 54 92 54 92s54-52 54-92c0-29-24-52-54-52zm0 74a22 22 0 1 1 0-44 22 22 0 0 1 0 44z" fill="#FE5000"/>
+        <rect y="200" width="600" height="200" fill="url(#fade)"/>
+        <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9E2A2B" stop-opacity="0"/><stop offset="1" stop-color="#7E1F20"/></linearGradient></defs>
+      </svg>
+      <h3 data-en="Come visit us">زورونا في تشاز</h3>
+      <p data-en="Find the restaurant on Google Maps and get directions.">موقع المطعم على خرائط Google مع الاتجاهات.</p>
+      <span class="btn" data-en="Open in Google Maps">افتح في خرائط Google</span>
+    </a>
+    <div class="contact" id="contact">
+      <h2 class="sec-h" data-en="Get in &lt;span&gt;touch&lt;/span&gt;" data-html><span>تواصل</span> معنا</h2>
+      <a class="ci" href="tel:+966565584874"><i style="background:var(--or)"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1z"/></svg></i><span><small data-en="Call us">اتصل بنا</small><b class="ltr">056 558 4874</b></span></a>
+      <a class="ci" href="https://wa.me/966565584874" target="_blank" rel="noopener"><i style="background:#25D366"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></svg></i><span><small data-en="Order on WhatsApp">اطلب عبر واتساب</small><b class="ltr">+966 56 558 4874</b></span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--rd);color:#fff;padding-block:36px}
+.foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.foot img{height:44px;width:auto}
+.foot p{margin:0;opacity:.85;font-size:14px}
+.fab{position:fixed;inset-block-end:18px;inset-inline-end:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.fab svg{width:32px;height:32px;fill:#fff}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <img src="img/logo-white.png" alt="TCHAZ تشاز" width="640" height="314">
+    <p><span data-en="© TCHAZ Burger. All rights reserved.">© تشاز برجر. جميع الحقوق محفوظة.</span> · <a href="tel:+966565584874" class="ltr">0565584874</a></p>
+  </div>
+</footer>
+<a class="fab" href="https://wa.me/966565584874" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></svg></a>
+
+<script>
+{
+const IMG='https://foodics-console-production.s3.eu-west-1.amazonaws.com/images/995430_';
+const CATS=[
+ {id:'chicken',ar:'ساندوتشات الدجاج',en:'Chicken sandwiches'},
+ {id:'beef',ar:'ساندوتشات اللحم',en:'Beef sandwiches'},
+ {id:'wraps',ar:'ساندوتشات التورتيلا راب',en:'Tortilla wraps'},
+ {id:'kids',ar:'وجبات أطفال',en:'Kids’ meals'},
+ {id:'sides',ar:'الطلبات الجانبية',en:'Sides'},
+ {id:'drinks',ar:'المشروبات',en:'Drinks'},
+ {id:'sauces',ar:'الصوصات',en:'Sauces'}];
+// [category, name ar, name en, desc ar, desc en, price, kcal, image, kind]  kind: s=signature, t=toy, a=add-on, m=compact row
+const ITEMS=[
+['chicken','هالبينو تشكن برجر','Jalapeño Chicken Burger','برجر دجاج مقرمش مع شرائح الهالبينو الحار، صوص تشاز الحار الخاص، جبنة شيدر أمريكية ذائبة، خس وطماطم وبصل طازج.','Crispy chicken with hot jalapeño slices, our spicy Tchaz sauce, melted American cheddar, fresh lettuce, tomato and onion.',18,700,'1784116415_a243b284-5689-403f-b3a4-f1fd6df57d53'],
+['chicken','كلاسيك تشكن برجر','Classic Chicken Burger','برجر دجاج مقرمش مع شريحة شيدر أمريكية ذائبة، مايونيز كريمي، خس وطماطم في خبز برجر طري.','Crispy chicken with melted American cheddar, creamy mayo, lettuce and tomato in a soft bun.',18,650,'1784116464_a243b2ce-d0a9-4a7b-98b5-95758c98280c'],
+['chicken','زيادة شريحة برجر دجاج','Extra chicken patty','','',6,0,'1784117071_a243b66d-2d82-4b7c-a86c-50a54a0ab569','a'],
+['beef','هيرو تشاز','Hero Tchaz','قطعة لحم برجر 140 جرام مع شريحتين من الجبنة الأمريكية وصوص تشاز.','A 140 g beef patty with two slices of American cheese and Tchaz sauce.',24,920,'1784116609_a243b3ac-bccd-4bbb-b2f8-5c3541822c39','s'],
+['beef','كلاسيك برجر (أولد سكول)','Classic Burger (Old School)','برجر لحم صافي مع شيدر أمريكية ذائبة، مايونيز كريمي، مخلل مقرمش، خس وطماطم وبصل في خبز طري.','Pure beef, melted American cheddar, creamy mayo, crunchy pickles, lettuce, tomato and onion in a soft bun.',20,812,'1784116580_a243b380-a6fb-44bd-8a43-0251a65b0a62'],
+['beef','بلو تشيز برجر','Blue Cheese Burger','برجر لحم مع جبنة البلو تشيز الغنية وصوص المايونيز الكريمي.','Beef burger with rich blue cheese and creamy mayo — bold and distinctive.',20,840,'1784116641_a243b3dc-f0cc-4a93-9b4d-678eb389dfe1'],
+['beef','هالبينو برجر','Jalapeño Beef Burger','برجر لحم مع الهالبينو الحار، صوص تشاز الحار الخاص، شيدر أمريكية ذائبة، خس وطماطم وبصل طازج.','Beef with hot jalapeños, spicy Tchaz sauce, melted cheddar, lettuce, tomato and onion.',20,810,'1784116690_a243b429-1573-4350-99bf-158b1bd8c917'],
+['beef','جريل بيف هوت دوج','Grilled Beef Hot Dog','هوت دوج لحم بقري مشوي على اللهب مع صوص المستردة والكاتشب.','Flame-grilled beef hot dog with mustard and ketchup.',14,492,'1784116727_a243b460-2195-4458-b3eb-69ab2b238732'],
+['beef','زيادة قطعة برجر لحم','Extra beef patty','','',7,0,'1784118319_a243bdde-2350-4a09-aac8-9fbef0c08b3d','a'],
+['wraps','تشكن راب استربس بصوص الرانش','Ranch Chicken Strips Wrap','شرائح دجاج مقرمشة في تورتيلا طازجة مع صوص الرانش الكريمي، خس، طماطم وجبنة ذائبة.','Crispy chicken strips in a soft tortilla with creamy ranch, lettuce, tomato and melted cheese.',15,780,'1784371980_a249a5ce-057e-44cf-8a1b-1a26af5b2fd5'],
+['wraps','تشكن راب استربس بصوص الباربكيو','BBQ Chicken Strips Wrap','شرائح دجاج مقرمشة في تورتيلا طازجة مع صوص الباربكيو، خس، طماطم وجبنة ذائبة.','Crispy chicken strips in a soft tortilla with rich BBQ sauce, lettuce, tomato and melted cheese.',15,618,'1784372073_a249a65c-1582-4fd1-a08d-919615527b89'],
+['wraps','تشكن راب استربس بصوص هاني مسترد','Honey Mustard Chicken Strips Wrap','شرائح دجاج مقرمشة في تورتيلا طازجة مع صوص الهاني مسترد، خس، طماطم وجبنة ذائبة.','Crispy chicken strips in a soft tortilla with honey mustard, lettuce, tomato and melted cheese.',15,750,'1784372035_a249a621-ce95-4cc1-9788-f954ed33306d'],
+['kids','وجبة تشكن ناجتس 6 قطع','6-Piece Chicken Nuggets Meal','ست قطع ناجتس ذهبية مقرمشة مع بطاطس ساخنة وعصير منعش ولعبة.','Six golden nuggets with hot fries, a juice and a toy.',17,530,'1784474494_a24c08d6-2f15-4082-b0de-feb3cf9655b4','t'],
+['kids','وجبة أطفال تشكن ساندوتش','Kids Chicken Sandwich Meal','ساندوتش دجاج مع المايونيز والخس، مع بطاطس وعصير ولعبة.','Chicken sandwich with mayo and lettuce, fries, a juice and a toy.',17,640,'1784474472_a24c08b4-fcb2-4904-be85-664240634247','t'],
+['kids','وجبة أطفال تشكن ستربس','Kids Chicken Strips Meal','قطعتان من التشكن ستربس المقرمشة مع بطاطس وعصير ولعبة.','Two crispy chicken strips with fries, a juice and a toy.',17,520,'1784474461_a24c08a2-f73e-4bf4-a94d-803a8001a02b','t'],
+['kids','وجبة أطفال برجر لحم','Kids Beef Burger Meal','برجر لحم مع بطاطس مقلية ذهبية وعصير ولعبة مجانية.','Beef burger with golden fries, a juice and a free toy.',17,608,'1784474450_a24c0893-4405-4ab4-8a08-ea97496c54cf','t'],
+['sides','بطاطس تشيز بالدجاج','Cheesy Chicken Fries','بطاطس مقرمشة مغطاة بقطع الدجاج وصوص جبنة الشيدر الذائبة.','Crispy fries topped with chicken pieces and melted cheddar sauce.',15,814,'1784468871_a24be752-5d25-4397-993b-0b37b72b7485'],
+['sides','بطاطس هالبينو تشيزي','Spicy Jalapeño Cheese Fries','بطاطس مقرمشة مع صوص الشيدر وشرائح الهالبينو الحارة.','Crispy fries with cheddar sauce and hot jalapeño slices.',12,670,'1784468898_a24be77b-af91-4cf8-b3d4-2fee77022354'],
+['sides','موزاريلا ستيكس 3 قطع','Mozzarella Sticks (3 pcs)','أصابع موزاريلا مقرمشة من الخارج وذائبة من الداخل.','Crunchy outside, gooey melted mozzarella inside.',10,314,'1784468813_a24be6fa-1c04-4e93-a1a8-f35ede52b2a8'],
+['sides','هالبينو بايتس 5 قطع','Jalapeño Bites (5 pcs)','قطع ذهبية مقرمشة محشوة بالهالبينو وصوص الشيدر.','Golden bites stuffed with jalapeño and cheddar.',10,310,'1784468832_a24be716-dc7e-4dcf-9d28-b6bd205fbcd3'],
+['sides','حلقات بصل 7 قطع','Onion Rings (7 pcs)','حلقات بصل ذهبية بتغليفة خفيفة مقرمشة.','Golden onion rings in a light, crunchy batter.',10,379,'1784468843_a24be727-b285-4f66-854f-491c78536b00'],
+['sides','بطاطس مقلية','French Fries','أصابع بطاطس ذهبية مقرمشة تُقدَّم ساخنة.','Golden, crispy fries served hot.',3,400,'1784468888_a24be76b-98a9-4811-9669-58ea4ea9a51f'],
+['sides','حوّل الساندوتش إلى وجبة (بطاطس + مشروب غازي)','Make it a meal (fries + soft drink)','','',6,510,'1784468908_a24be789-e08d-44c7-84f9-8c641e4b5de7','a'],
+['sides','زيادة شريحة جبن أمريكي','Extra American cheese slice','','',2,0,'1784469521_a24beb32-50ea-432e-ad60-074bfa313e88','a'],
+['drinks','مشروبات غازية','Soft drinks','','',5,0,'1784470239_a24bef78-ce7b-454e-a4d1-17b2fc0c7f23','m'],
+['drinks','مياه معدنية','Mineral water','','',1,0,'1784470228_a24bef68-7be7-4f29-b84a-6960ed99c10b','m'],
+['sauces','صوص تشاز الخاص','Tchaz Special Sauce','','',2,320,'1784377834_a249c8b2-6b29-4e32-85f9-3a5f9df0313f','m'],
+['sauces','صوص تشاز الحرّاق الخاص','Tchaz Special Spicy Sauce','','',2,313,'1784377793_a249c873-8fc6-42fc-bbaa-1990a1402129','m'],
+['sauces','صوص تشاز ماك','Tchaz Mac Sauce','','',2,220,'1784377452_a249c66b-896f-4e48-81a4-8912dac3922e','m'],
+['sauces','صوص جبنة شيدر','Cheddar Cheese Sauce','','',2,0,'1784378110_a249ca57-537e-4272-953c-5f2a2018fdce','m'],
+['sauces','صوص رانش','Ranch Sauce','','',2,217,'1784377753_a249c837-3701-42d0-b155-7e3d36de41e3','m'],
+['sauces','صوص باربكيو','BBQ Sauce','','',2,414,'1784377417_a249c636-289a-43e7-baef-262762729dd1','m'],
+['sauces','صوص هاني مسترد','Honey Mustard Sauce','','',2,289,'1784377380_a249c5fe-3e88-4703-abc2-04273f0cf1e7','m']];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='ar';
+const T={sar:{ar:'ر.س',en:'SAR'},kc:{ar:'سعرة',en:'kcal'},sig:{ar:'الأشهر',en:'Signature'},toy:{ar:'مع لعبة',en:'With a toy'},add:{ar:'إضافات',en:'Add-ons'},plus:{ar:'+',en:'+'}};
+const t=k=>T[k][L];
+const pic=(it,lazy)=>`<div class="ph"><img src="${IMG}${esc(it[7])}.png" alt="${esc(L=='ar'?it[1]:it[2])}" loading="${lazy?'lazy':'eager'}" onerror="this.parentNode.classList.add('no')">`;
+const price=(p,plus)=>`<span class="price">${plus?'+':''}<span class="ltr">${p}</span> <small>${t('sar')}</small></span>`;
+const kc=k=>k?`<span class="kc"><span class="ltr">${k}</span> ${t('kc')}</span>`:'';
+const row=(it,plus)=>`<div class="row">${pic(it,1)}</div><b>${esc(L=='ar'?it[1]:it[2])}${kc(it[6])}</b>${price(it[5],plus)}</div>`;
+
+function render(){
+  document.getElementById('chips').innerHTML=CATS.map((c,i)=>`<a href="#c-${c.id}"${i?'':' class="on"'}>${esc(c[L])}</a>`).join('');
+  document.getElementById('cats').innerHTML=CATS.map(c=>{
+    const all=ITEMS.filter(i=>i[0]==c.id);
+    const cards=all.filter(i=>!i[8]||i[8]=='s'||i[8]=='t');
+    const mini=all.filter(i=>i[8]=='m'), adds=all.filter(i=>i[8]=='a');
+    return `<div class="cat" id="c-${c.id}"><h3>${esc(c[L])}</h3>`+
+      (cards.length?`<div class="grid">${cards.map(it=>`<article class="card">${pic(it,1)}${it[8]=='s'?`<span class="tag">${t('sig')}</span>`:it[8]=='t'?`<span class="tag">${t('toy')}</span>`:''}</div><div class="cb"><h4>${esc(L=='ar'?it[1]:it[2])}</h4><p>${esc(L=='ar'?it[3]:it[4])}</p><div class="ft">${price(it[5])}${kc(it[6])}</div></div></article>`).join('')}</div>`:'')+
+      (mini.length?`<div class="mini">${mini.map(it=>row(it)).join('')}</div>`:'')+
+      (adds.length?`<div class="adds">${t('add')}</div><div class="mini">${adds.map(it=>row(it,1)).join('')}</div>`:'')+
+      `</div>`;}).join('');
+  watch();
+}
+
+let io;
+function watch(){
+  if(io)io.disconnect();
+  if(!('IntersectionObserver' in window))return;
+  io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;
+    const a=document.querySelectorAll('#chips a');
+    a.forEach(x=>{const on=x.getAttribute('href')=='#'+e.target.id;x.classList.toggle('on',on);if(on)x.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})});}},{rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('.cat').forEach(c=>io.observe(c));
+}
+
+const texts=[...document.querySelectorAll('[data-en]')];
+texts.forEach(el=>{el.dataset.ar=el.innerHTML});
+function setLang(l){
+  L=l;const h=document.documentElement;
+  h.lang=l;h.dir=l=='ar'?'rtl':'ltr';
+  texts.forEach(el=>{if(l=='ar')el.innerHTML=el.dataset.ar;else if(el.hasAttribute('data-html'))el.innerHTML=el.dataset.en;else el.textContent=el.dataset.en});
+  document.getElementById('lang').textContent=l=='ar'?'English':'العربية';
+  document.title=l=='ar'?'تشاز برجر | TCHAZ Burger':'TCHAZ Burger | تشاز برجر';
+  render();
+  try{localStorage.setItem('tchaz-lang',l)}catch(e){}
+}
+document.getElementById('lang').addEventListener('click',()=>setLang(L=='ar'?'en':'ar'));
+let start='ar';
+try{start=localStorage.getItem('tchaz-lang')||'ar'}catch(e){}
+if(location.hash=='#en'||/[?&]lang=en/.test(location.search))start='en';
+if(start=='en')setLang('en');else render();
+}
+</script>
+</body>
+</html>
