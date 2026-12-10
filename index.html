@@ -83,18 +83,16 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
 .shot{position:relative;justify-self:center;width:min(100%,480px);margin:0}
 .shot::before{content:"";position:absolute;inset:7% -5% -5% 7%;background:var(--rd);border-radius:34px;transform:rotate(5deg)}
 .frame{position:relative;aspect-ratio:1;border-radius:34px;overflow:hidden;background:var(--be3);border:6px solid #fff;transform:rotate(-3deg);box-shadow:0 34px 60px -24px rgba(60,10,0,.55)}
-.frame img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.shot:hover .frame img{transform:scale(1.05)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease,transform 3.2s ease-out;transform:scale(1.06)}
+.frame img.on{opacity:1;transform:scale(1)}
 .frame svg{display:none;width:100%;height:100%;padding:6%}
 .shot.no .frame img{display:none}.shot.no .frame svg{display:block}
-.badge{position:absolute;inset-block-end:-18px;inset-inline-start:-8px;background:#fff;color:#24140F;border-radius:18px;padding:12px 20px;box-shadow:0 14px 30px -10px rgba(0,0,0,.35);display:grid;line-height:1.3}
-.badge b{font-size:17px}.badge span{font-size:22px;font-weight:700;color:var(--rd);white-space:nowrap}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;text-align:center}.hero .name{margin-inline:auto}.hero p{margin-inline:auto}.cta{justify-content:center}.shot{width:min(86%,330px);margin-block:12px 20px}.badge{text-align:start}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;text-align:center}.hero .name{margin-inline:auto}.hero p{margin-inline:auto}.cta{justify-content:center}.shot{width:min(86%,330px);margin-block:12px 20px}}
 </style>
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <img class="name emb" src="img/logo-beige.png" alt="TCHAZ تشاز" width="640" height="314">
+      <img class="name" src="img/logo-red.png" alt="TCHAZ تشاز" width="640" height="314">
       <h1 data-en="Burgers with a signature twist">وجبات البرجر بطابع خاص</h1>
       <p data-en="Crispy chicken, juicy beef, rich wraps and our own sauces — fresh ingredients and bold flavour in every bite.">دجاج مقرمش، لحم شهي، راب غني، وصوصات تشاز الخاصة — مكونات طازجة ونكهة جريئة في كل لقمة.</p>
       <div class="cta">
@@ -102,9 +100,9 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
         <a class="btn wa" href="https://wa.me/966562355942" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span data-en="Order on WhatsApp">اطلب عبر واتساب</span></a>
       </div>
     </div>
-    <figure class="shot">
+    <figure class="shot" aria-label="صور من منيو تشاز">
       <div class="frame">
-        <img src="https://foodics-console-production.s3.eu-west-1.amazonaws.com/images/995430_1784116609_a243b3ac-bccd-4bbb-b2f8-5c3541822c39.png" alt="هيرو تشاز — برجر لحم" width="800" height="800" fetchpriority="high" onerror="this.closest('.shot').classList.add('no')">
+        <img class="on" id="slide0" src="https://foodics-console-production.s3.eu-west-1.amazonaws.com/images/995430_1784116609_a243b3ac-bccd-4bbb-b2f8-5c3541822c39.png" alt="" width="800" height="800" fetchpriority="high" onerror="this.dataset.bad=1;this.closest('.shot').classList.add('no')">
       <svg viewBox="0 0 520 440" aria-hidden="true">
         <ellipse cx="260" cy="404" rx="200" ry="22" fill="#000" opacity=".16"/>
         <g>
@@ -121,7 +119,6 @@ h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
         </g>
       </svg>
       </div>
-      <figcaption class="badge"><b data-en="Hero Tchaz · beef burger">هيرو تشاز · برجر لحم</b><span data-en="24 SAR">24 ر.س</span></figcaption>
     </figure>
   </div>
 </section>
@@ -374,6 +371,26 @@ let start='ar';
 try{start=localStorage.getItem('tchaz-lang')||'ar'}catch(e){}
 if(location.hash=='#en'||/[?&]lang=en/.test(location.search))start='en';
 if(start=='en')setLang('en');else render();
+// hero slideshow: every menu photo, no names or prices
+const frame=document.querySelector('.frame'),shot=document.querySelector('.shot');
+const first=document.getElementById('slide0');
+const srcs=[...new Set(ITEMS.map(it=>IMG+it[7]+'.png'))].filter(u=>u!==first.src);
+const slides=[first];let si=0,timer;
+const mk=u=>{const im=new Image();im.alt='';im.decoding='async';im.onerror=()=>{im.dataset.bad=1;im.remove()};im.src=u;frame.insertBefore(im,frame.querySelector('svg'));return im};
+function next(){
+  if(first.dataset.bad)return;
+  if(slides.length<srcs.length+1)slides.push(mk(srcs[slides.length-1]));
+  const live=slides.filter(s=>!s.dataset.bad&&s.complete&&s.naturalWidth);
+  if(live.length<2)return;
+  const cur=slides[si];let n=si;
+  do{n=(n+1)%slides.length}while(slides[n].dataset.bad||!slides[n].complete||!slides[n].naturalWidth);
+  cur.classList.remove('on');slides[n].classList.add('on');si=n;
+  if(slides.length<srcs.length+1)slides.push(mk(srcs[slides.length-1]));
+}
+const play=()=>{clearInterval(timer);if(!RM.matches&&!document.hidden)timer=setInterval(next,3000)};
+document.addEventListener('visibilitychange',play);
+shot.addEventListener('mouseenter',()=>clearInterval(timer));shot.addEventListener('mouseleave',play);
+slides.push(mk(srcs[0]));play();
 }
 </script>
 </body>
