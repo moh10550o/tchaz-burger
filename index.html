@@ -92,7 +92,7 @@ html[lang=en] .cat h3{font-size:clamp(19px,2vw,24px)}
 :root[data-theme=dark] .hero .name-l{display:none}:root[data-theme=dark] .hero .name-d{display:block}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hero .name-l{display:none}:root:not([data-theme=light]) .hero .name-d{display:block}}
 .hero h1{font-size:clamp(28px,4.2vw,50px);font-weight:700;margin-top:28px}
-.hero p{font-size:clamp(16px,1.6vw,19px);max-width:34em;margin:14px 0 26px;color:var(--hp);text-align:justify;text-align-last:start}
+.hero p{font-size:clamp(16px,1.6vw,19px);max-width:34em;margin:14px 0 26px;color:var(--hp);text-align:justify;text-justify:inter-word;letter-spacing:0;word-spacing:normal;text-align-last:start}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .cta .w{background:transparent;color:var(--hl);box-shadow:inset 0 0 0 2px var(--hl)}
 .cta .wa{background:var(--rd)}
@@ -143,7 +143,8 @@ html[lang=en] .cat h3{font-size:clamp(19px,2vw,24px)}
 .about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
 .about h2,.sec-h{font-size:clamp(28px,3.6vw,44px);font-weight:700}
 .about h2 span,.sec-h span{color:var(--or)}
-.about p{font-size:17px;color:var(--mu);margin:16px 0 0;max-width:62ch;text-align:justify}
+.about p{font-size:17px;color:var(--mu);margin:16px 0 0;max-width:62ch;text-align:justify;text-justify:inter-word;letter-spacing:0;word-spacing:normal}
+html[lang=ar] :is(.hero p,.about p){font-family:"Noto Kufi Arabic",Tahoma,sans-serif;font-kerning:normal;font-variant-ligatures:normal}
 .facts{display:grid;gap:14px}
 .fact{display:flex;gap:16px;align-items:center;background:var(--sf);border:1px solid var(--ln);border-radius:18px;padding:16px 18px}
 .fact i{flex:none;width:52px;height:52px;border-radius:14px;background:var(--or);display:grid;place-items:center;font-style:normal}
